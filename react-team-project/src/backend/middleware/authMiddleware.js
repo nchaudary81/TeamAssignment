@@ -8,30 +8,18 @@ import jwt from "jsonwebtoken";
 function requireAuth(req, res, next) {
   const authHeader = req.headers.authorization;
 
-  if (!authHeader) {
+  if (!authHeader || !authHeader.startsWith("Bearer ")) {
     return res.status(401).json({
-      message: "You must log in to access this page.",
-    });
-  }
-
-  if (!authHeader.startsWith("Bearer ")) {
-    return res.status(401).json({
-      message: "Authentication token is incorrectly formatted. Please log in again.",
+      message: "Unauthorized. Please log in.",
     });
   }
 
   const token = authHeader.split(" ")[1];
 
-  if (!token) {
-    return res.status(401).json({
-      message: "No authentication token was provided. Please log in again.",
-    });
-  }
-
   if (!process.env.JWT_SECRET) {
     console.error("JWT_SECRET is not configured.");
     return res.status(500).json({
-      message: "Authentication is temporarily unavailable. Please try again later.",
+      message: "Server configuration error.",
     });
   }
 
@@ -42,20 +30,8 @@ function requireAuth(req, res, next) {
 
     next();
   } catch (error) {
-    if (error.name === "TokenExpiredError") {
-      return res.status(401).json({
-        message: "Your session has expired. Please log in again.",
-      });
-    }
-
-    if (error.name === "JsonWebTokenError") {
-      return res.status(401).json({
-        message: "Your authentication token is invalid. Please log in again.",
-      });
-    }
-
     return res.status(401).json({
-      message: "Authentication failed. Please log in again.",
+      message: "Invalid or expired token.",
     });
   }
 }
