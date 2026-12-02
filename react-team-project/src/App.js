@@ -124,11 +124,11 @@ const App = () => {
           </Routes>
         </main>
 
-        <div>
+        {/* <div>
           {skills.map((skill) => (
             <div key={skill.id}>{skill.name}</div>
           ))}
-        </div>
+        </div> */}
 
         <Footer />
       </div>

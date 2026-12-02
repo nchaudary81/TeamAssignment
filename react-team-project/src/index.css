@@ -38,9 +38,20 @@ body {
   font-size: 16px;
   line-height: 1.6;
   margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.App {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+}
+
+main {
+  flex: 1;
 }
 
 button {
@@ -59,7 +70,6 @@ button {
   background-color: #003118;
   color: white;
   text-align: center;
-  margin-top: auto;
 }
 
 .footer p {
