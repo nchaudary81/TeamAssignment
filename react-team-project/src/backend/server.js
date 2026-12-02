@@ -5,6 +5,7 @@
 // const app = express();
 
 import "dotenv/config";
+console.log("JWT_SECRET loaded:", Boolean(process.env.JWT_SECRET));
 import express from "express";
 import cors from "cors";
 import skillRouter from "./routes/skills.js";
