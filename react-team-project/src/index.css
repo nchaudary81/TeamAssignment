@@ -34,10 +34,17 @@
 body {
   background-color: lightblue;
   color: black;
-  font-family: Georgia, "Times New Roman", Times, serif;
+  font-family: Arial, Helvetica, sans-serif;
   font-size: 16px;
-  line-height: 1.6em;
+  line-height: 1.6;
   margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+  font-family: inherit;
 }
 
 .container {
@@ -52,6 +59,7 @@ body {
   background-color: #003118;
   color: white;
   text-align: center;
+  margin-top: auto;
 }
 
 .footer p {
@@ -244,7 +252,7 @@ body {
 
 .about-intro h1 {
   color: #007f3e;
-  font-size: 32px;
+  font-size: 36px;
   margin-top: 0;
 }
 
