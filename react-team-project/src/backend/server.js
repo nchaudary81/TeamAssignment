@@ -4,7 +4,8 @@
 // const cors = require("cors");
 // const app = express();
 
-import "dotenv/config";
+import dotenv from "dotenv";
+dotenv.config({ path: "./src/backend/.env" });
 import express from "express";
 import cors from "cors";
 import skillRouter from "./routes/skills.js";

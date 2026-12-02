@@ -1,5 +1,6 @@
 // Connecting database
-import "dotenv/config";
+import dotenv from "dotenv";
+dotenv.config({ path: "./src/backend/.env" });
 import pg from "pg";
 
 const { Pool } = pg;
