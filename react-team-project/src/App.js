@@ -29,6 +29,12 @@ const App = () => {
     setToken(newToken);
   }
 
+  // Clear JWT token on logout
+  function handleLogout() {
+    sessionStorage.removeItem("token");
+    setToken(null);
+  }
+
   // Load skills when a user is logged in
   useEffect(() => {
     // Load skills even if the user is not logged in
@@ -80,7 +86,7 @@ const App = () => {
   return (
     <Router>
       <div className="App">
-        <Header />
+        <Header isLoggedIn={!!token} onLogout={handleLogout} />
 
         <main>
           <Routes>

@@ -141,7 +141,17 @@ button {
   border-radius: 20px;
 }
 
-.login-link:hover {
+.logout-link {
+  padding: 9px 16px;
+  border: 1px solid white;
+  border-radius: 20px;
+  background-color: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.login-link:hover,
+.logout-link:hover {
   background-color: #004d91;
 }
 
