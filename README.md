@@ -55,7 +55,7 @@ npm run build
 ```
 
 Builds the production frontend into the `dist` folder.
-Vite optimizes the frontend assets, must deploy the backend API separately.
+Vite optimizes the frontend assets, but must deploy the backend API separately.
 
 ## API documentation
 Our project works on the backend at http://localhost:8080 locally. We used the POST methods for authentication and two approaches which were /api/auth/register which registers a new account and /api/auth/login which allows the user to log in to that said account they are registered under. We also have GET/POST/PUT/DELETE methods for our skills which are as follows;  get/api/skills which allows you to view all available skills, get/api/skill/mine view the logged in users skills, post/api/skills which creates a skill, get/api/skills/:id view a specific skill, put/api/skills/:id updates a skill, delete/api/skills:id which deletes a skill.  
