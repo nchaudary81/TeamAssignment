@@ -8,7 +8,7 @@ SkillBridge is an app that enables student connection, building a community of s
 ## API documentation
 
 ## User roles
-Guest/Unauthenticated: Can view home page with available posted skills, about page, and login/register pages.
+Guest/Unauthenticated: Can view home page with available posted skills, about page, and login/register pages.<br>
 Member: Can view own posted skills, view requests for own skills/requests sent for other skills, share a skill, and find other skills posted.
 
 ## Workflows
