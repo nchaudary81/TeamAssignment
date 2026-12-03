@@ -31,5 +31,6 @@ Database Workflow
 2. Users skills: this stores each users skill according to their user id as well as what the skill id
 
 3. Skills request: this stores each request made by any registered user and their skill as well as their request id 
+
 ## AI assistance disclosure
 For most of us, we used Claude and Gemini to help troubleshoot backend issues and things we weren't necessarily taught, like deployment and rendering. Very specific issues such as the middleware authentication endpoints were created after several questions from Gemini and we used that to help build off of our own code and make it personal to our project.  
