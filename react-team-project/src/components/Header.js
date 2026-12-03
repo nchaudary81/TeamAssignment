@@ -1,7 +1,15 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
-const Header = () => {
+const Header = ({ isLoggedIn, onLogout }) => {
+  const navigate = useNavigate();
+
+  // Handle logout and redirect to home page
+  function handleLogout() {
+    onLogout();
+    navigate("/");
+  }
+
   return (
     <>
       <header className="header">
@@ -15,12 +23,25 @@ const Header = () => {
         </div>
 
         <div className="nav-right">
-          <Link to="/login" className="login-link">
-            Login
-          </Link>
-          <Link to="/register" className="register-link">
-            Register
-          </Link>
+          {isLoggedIn ? (
+            <button
+              type="button"
+              className="logout-link"
+              onClick={handleLogout}
+            >
+              Log out
+            </button>
+          ) : (
+            <>
+              <Link to="/login" className="login-link">
+                Login
+              </Link>
+
+              <Link to="/register" className="register-link">
+                Register
+              </Link>
+            </>
+          )}
         </div>
       </nav>
     </>

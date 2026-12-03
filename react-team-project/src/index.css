@@ -34,10 +34,28 @@
 body {
   background-color: lightblue;
   color: black;
-  font-family: Georgia, "Times New Roman", Times, serif;
+  font-family: Arial, Helvetica, sans-serif;
   font-size: 16px;
-  line-height: 1.6em;
+  line-height: 1.6;
   margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+button {
+  font-family: inherit;
 }
 
 .container {
@@ -123,7 +141,17 @@ body {
   border-radius: 20px;
 }
 
-.login-link:hover {
+.logout-link {
+  padding: 9px 16px;
+  border: 1px solid white;
+  border-radius: 20px;
+  background-color: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.login-link:hover,
+.logout-link:hover {
   background-color: #004d91;
 }
 
@@ -244,7 +272,7 @@ body {
 
 .about-intro h1 {
   color: #007f3e;
-  font-size: 32px;
+  font-size: 36px;
   margin-top: 0;
 }
 
